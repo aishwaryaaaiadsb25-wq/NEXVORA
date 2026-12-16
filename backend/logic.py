@@ -2,8 +2,8 @@
 from datetime import date, datetime, timedelta, timezone
 
 XP_PER_LEVEL = 250
-PASS_PERCENT = 70          # final assessment / boss battle pass mark
-LESSON_QUIZ_PASS = 2       # correct answers needed (out of 3) to complete a lesson
+PASS_PERCENT = 70          # final assessment 
+LESSON_QUIZ_PASS = 2       # correct answers needed (out of 3) 
 LESSON_PERFECT_BONUS = 10
 FINAL_ASSESSMENT_XP = 100
 FINAL_ASSESSMENT_QUESTIONS = 10
