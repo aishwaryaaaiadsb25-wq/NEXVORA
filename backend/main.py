@@ -191,7 +191,7 @@ def lesson_row(connection, lesson_id):
     return row
 
 
-# =============================================================== courses & lessons
+# =============================================================== courses
 @app.get("/api/courses")
 def list_courses(user=Depends(current_user)):
     with connect() as connection:
