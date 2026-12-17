@@ -66,7 +66,7 @@ def connect():
     return db.get_connection()
 
 
-# =============================================================== auth
+# ======================================
 def hash_password(password, salt):
     return hashlib.pbkdf2_hmac("sha256", password.encode(), bytes.fromhex(salt), 120_000).hex()
 
